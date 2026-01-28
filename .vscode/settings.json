@@ -1,0 +1,17 @@
+{
+  "java.debug.settings.onBuildFailureProceed": true,
+  // "code-runner.executorMap": {
+  //   "java": "cd $dir && javac $fileName && java $fileNameWithoutExt"
+  // },
+  // "code-runner.runInTerminal": true
+  "editor.inlineSuggest.enabled": false,
+  "github.copilot.enable": {
+    "plaintext": false,
+    "markdown": false,
+    "scminput": false,
+    "javascript": false,
+    "java": false,
+    "*": false
+  },
+  "github.copilot.nextEditSuggestions.enabled": false
+}
